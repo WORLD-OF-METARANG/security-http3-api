@@ -1,0 +1,36 @@
+{
+	admin off
+	auto_https disable_redirects
+	servers udp/443 {
+		protocols h3
+		allow_0rtt false
+	}
+}
+
+https://api.metarang.com:443 {
+	bind udp/0.0.0.0
+
+	tls /etc/metarang-pki/public/fullchain.pem /etc/metarang-pki/public/privkey.pem {
+		protocols tls1.3 tls1.3
+		client_auth {
+			mode require_and_verify
+			trust_pool file {
+				pem_file /etc/metarang-pki/client-trust/client-trust-bundle.pem
+			}
+		}
+	}
+
+	header {
+		Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+		X-Content-Type-Options "nosniff"
+		-Server
+	}
+
+	reverse_proxy https://10.20.0.20:8443 {
+		transport http {
+			tls_client_auth /etc/metarang-pki/gateway/gateway-client.crt /etc/metarang-pki/gateway/gateway-client.key
+			tls_trusted_ca_certs /etc/metarang-pki/internal/backend-root-ca.crt
+			tls_server_name api-backend.internal
+		}
+	}
+}
