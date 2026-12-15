@@ -1,0 +1,64 @@
+{
+  "dna_schema_version": "1.0.0",
+  "generated_at": "2026-12-15T08:39:24Z",
+  "identity": {
+    "repo": "security-http3-api",
+    "organization": "WORLD-OF-METARANG",
+    "visibility": "public",
+    "license": "AGPL-3.0",
+    "layer": "repos",
+    "architecture_group": "DevOps & Security",
+    "science_branch": "devops-cybersecurity",
+    "criticality_tier": "tier-2-domain-service",
+    "owning_teams": [
+      "security-red-team",
+      "backend-microservices"
+    ],
+    "has_agents_md": true
+  },
+  "hyperscale_profile": {
+    "target_user_scale": "100M+_concurrent_ecosystem",
+    "deployment_plane": "declarative-schema-or-ci",
+    "stateless_execution": false,
+    "sla_p99_target_ms": 0,
+    "edge_caching_required": false
+  },
+  "contracts": {
+    "exposed_counts": {
+      "proto": 0,
+      "sol": 0,
+      "openapi": 0,
+      "abi_json": 0
+    },
+    "exposed_proto_services": [],
+    "consumed_domains": [],
+    "consumed_abis": [],
+    "web3_client_stack": []
+  },
+  "pre_merge_refactor_guards": {
+    "atomic_lock_peers": [
+      "ci-actions"
+    ],
+    "breaking_change_globs": [
+      "**/*.proto",
+      "**/*openapi*.*",
+      "**/*swagger*.*",
+      "**/*.sol",
+      "**/*.abi",
+      "**/migrations/*.sql",
+      "wrangler.toml"
+    ],
+    "mandatory_verification_commands": [
+      "python scripts/validate_http3_security.py",
+      "pytest"
+    ],
+    "require_code_graph_blast_radius": true,
+    "require_task_hub_linked_issue": true
+  },
+  "self_evolution_governance": {
+    "task_hub_tracked": true,
+    "ci_caller_workflow": ".github/workflows/metarang-core.yml",
+    "dao_public_decision_scope": "architectural-or-tokenomic-breaking-change",
+    "mcp_exposure": "/mcp"
+  }
+}

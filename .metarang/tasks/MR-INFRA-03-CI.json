@@ -1,0 +1,14 @@
+{
+  "task_uid": "MR-INFRA-03-CI",
+  "epic_uid": "EP-INFRA-00",
+  "parent_hub_issue": 19,
+  "repo_issue": 1,
+  "target_repo": "security-http3-api",
+  "shared_repos": [
+    "ci-actions"
+  ],
+  "fanout_mode": "SPLIT_PER_REPO",
+  "tier": "L4-architect",
+  "status": "in_review",
+  "updated_at": "2026-12-15T08:39:24Z"
+}
