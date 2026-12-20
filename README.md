@@ -1,4 +1,5 @@
 <!-- METARANG-7LANG-HEADER-START -->
+<!-- METARANG-DOC-REV: 2026-12-20T20:34:06Z | 0fdeea572e9f -->
 <div itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / security-http3-api" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/security-http3-api" />
@@ -9,7 +10,7 @@
 
 ![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
-**Official Languages (7/7):** [English](README.md) · [فارسی](docs/i18n/README.fa.md) · [العربية](docs/i18n/README.ar.md) · [Русский](docs/i18n/README.ru.md) · [简体中文](docs/i18n/README.zh.md) · [Türkçe](docs/i18n/README.tr.md) · [日本語](docs/i18n/README.ja.md)
+**Official Languages (7/7):** [English](https://github.com/WORLD-OF-METARANG/security-http3-api/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/security-http3-api/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/security-http3-api/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/security-http3-api/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/security-http3-api/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/security-http3-api/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/security-http3-api/blob/main/docs/i18n/README.ja.md)
 
 > **Architectural Role (`devops-cybersecurity` · `REPO-025`):** Zero-Override HTTP/3 + QUIC + TLS 1.3 + Dual-Hop mTLS API Gateway specification, hardened Caddy reference (`configs/Caddyfile.h3-strict`), declarative security policy (`policies/http3-zero-override-policy.json`), and automated Python compliance auditor (`scripts/validate_http3_security.py`).
 <!-- METARANG-7LANG-HEADER-END -->
